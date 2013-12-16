@@ -9,6 +9,7 @@
 * Handbrake - Best way to rip DVD's
 
 ## Get help diagnosing your Linux Mint
+* Boot Repair - a program to help resolve boot issues.
 * Currently requires guidance from particular helpers in the IRC channel.
 * It gathers information into a pastebin URL so the helper can get the data they need to assist you.
 * Current efforts are with sound, video, medibuntu
