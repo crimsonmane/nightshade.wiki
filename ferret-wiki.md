@@ -1,0 +1,23 @@
+# Accomplish the following by using Ferret:
+
+## Get popular software
+* Plex Media Server - A media server if you have Roku
+* PS3 Media Server - A media server if you have WDTV
+* Netflix-Desktop - Watch Netflix by running Firefox inside Wine
+* Netflix/Pipelight - Watch Netflix properly
+* Google Chrome - The proper web browser from Google (have you considered Chromium instead?)
+* Handbrake - Best way to rip DVD's
+
+## Get help diagnosing your Linux Mint
+* Currently requires guidance from particular helpers in the IRC channel.
+* It gathers information into a pastebin URL so the helper can get the data they need to assist you.
+* Current efforts are with sound, video, medibuntu
+* Eventually will auto-detect misconfigurations and resolve them.
+* Eventually will be more guided, resembling the windows troubleshooter.
+
+# Get ferret
+This command will download Ferret and save it in /home/(username) 
+``cd; wget https://raw.github.com/crimsonmane/nightshade/master/ferret -O ferret``
+
+Run Ferret with this command:
+``bash ferret``
