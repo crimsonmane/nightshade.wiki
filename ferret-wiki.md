@@ -16,6 +16,9 @@
 * Eventually will be more guided, resembling the windows troubleshooter.
 
 # Get ferret
+See the source code (it's a big bash script)
+[https://github.com/crimsonmane/nightshade/blob/master/ferret](https://github.com/crimsonmane/nightshade/blob/master/ferret)
+
 This command will download Ferret and save it in /home/(username) 
 ``cd; wget https://raw.github.com/crimsonmane/nightshade/master/ferret -O ferret``
 
