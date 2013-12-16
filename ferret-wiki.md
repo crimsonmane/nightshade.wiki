@@ -1,4 +1,4 @@
-# Accomplish the following by using Ferret:
+# Accomplish the following with Ferret:
 
 ## Get popular software
 * Plex Media Server - A media server if you have Roku
