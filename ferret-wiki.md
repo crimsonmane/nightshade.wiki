@@ -16,6 +16,8 @@
 * Eventually will auto-detect misconfigurations and resolve them.
 * Eventually will be more guided, resembling the windows troubleshooter.
 
+![ferret menu](http://i.imgbox.com/adsly4ie.png)
+
 # Get ferret
 See the source code (it's a big bash script)
 [https://github.com/crimsonmane/nightshade/blob/master/ferret](https://github.com/crimsonmane/nightshade/blob/master/ferret)
