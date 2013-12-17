@@ -22,7 +22,8 @@
 See the source code (it's a big bash script)
 [https://github.com/crimsonmane/nightshade/blob/master/ferret](https://github.com/crimsonmane/nightshade/blob/master/ferret)
 
-This command will download Ferret and save it in /home/(username) 
+This command will download Ferret and save it in /home/(username)
+It is also how to update Ferret.
 ``cd; wget https://raw.github.com/crimsonmane/nightshade/master/ferret -O ferret``
 
 Run Ferret with this command:
