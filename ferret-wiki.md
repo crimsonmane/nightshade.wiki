@@ -28,3 +28,10 @@ It is also how to update Ferret.
 
 Run Ferret with this command:
 ``bash ferret``
+
+## Contribute to the project
+As you help people resolve issues, you can have your fixes put into Ferret. We need to know the following:
+* What commands you ran to determine the issue
+* What data you gleaned from the output of that command that pointed you to the specific resolution
+* What terminal commands repaired the issue, and whether or not a reboot was required.
+* Whether or not this fix seems to be universal, specific to only certain Mint versions, specific to only certain desktop environments, or if this fix is related only to a very specific device.
