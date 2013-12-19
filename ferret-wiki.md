@@ -17,7 +17,8 @@
 * Eventually will auto-detect misconfigurations and resolve them.
 * Eventually will be more guided, resembling the windows troubleshooter.
 
-![ferret menu](http://i.imgbox.com/adsly4ie.png)
+## Screenshots
+![ferret menu](http://i.imgbox.com/aceCDdkS.png)
 
 # Get ferret
 See the source code (it's a big bash script)
