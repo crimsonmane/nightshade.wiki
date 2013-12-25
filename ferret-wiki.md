@@ -21,8 +21,7 @@ Contribution portal (bugs, requests, etc):
 * Eventually will be more guided, resembling the windows troubleshooter.
 
 ## Screenshots
-[URL=http://imgbox.com/aciyla68][IMG]http://t.imgbox.com/aciyla68.jpg[/IMG][/URL] 
-![http://t.imgbox.com/aciyla68.jpg](http://t.imgbox.com/aciyla68.jpg)
+![http://i.imgbox.com/aciyla68.png](http://i.imgbox.com/aciyla68.png)
 
 # Get ferret
 See the source code (it's a big bash script)
