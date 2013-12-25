@@ -9,16 +9,17 @@
 * Handbrake - Best way to rip DVD's
 
 ## Get help diagnosing your Linux Mint
+* Automatically checks if Medibuntu is in your sources, and prompts to remove it. Resolves update issue.
+* Automatically checks for wifi issues - currently only BCM43xx
 * Boot Repair - a program to help resolve boot issues.
 * Check your system for missing drivers (proprietary drivers) - currently it only opens your drivers dialogue; other modules will scan their respective areas for wrong drivers, such as nouveau on an nvidia system. We put this in as-is because a lot of users don't know how to get to their Additional Drivers, or are unaware that they need to.
 * Currently requires guidance from particular helpers in the IRC channel.
 * It gathers information into a pastebin URL so the helper can get the data they need to assist you.
-* Current efforts are with sound, video, medibuntu
-* Eventually will auto-detect misconfigurations and resolve them.
+* Ongoing efforts to auto-detect misconfigurations and resolve them.
 * Eventually will be more guided, resembling the windows troubleshooter.
 
 ## Screenshots
-![ferret menu](http://i.imgbox.com/aceCDdkS.png)
+![ferret menu](http://i.imgbox.com/acxvSNG3.png)
 
 # Get ferret
 See the source code (it's a big bash script)
