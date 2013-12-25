@@ -1,4 +1,6 @@
 # Accomplish the following with Ferret:
+Report bugs, issues, unexpected behaviors, suggestions, feature requests, etc:
+[https://github.com/crimsonmane/nightshade/issues](https://github.com/crimsonmane/nightshade/issues)
 
 ## Get popular software
 * Plex Media Server - A media server if you have Roku
