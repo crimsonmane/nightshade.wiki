@@ -1,5 +1,5 @@
 # Accomplish the following with Ferret:
-Report bugs, issues, unexpected behaviors, suggestions, feature requests, etc:<br>
+Contribution portal (bugs, requests, etc):<br>
 [https://github.com/crimsonmane/nightshade/issues](https://github.com/crimsonmane/nightshade/issues)
 
 ## Get popular software
