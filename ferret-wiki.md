@@ -5,6 +5,7 @@ Contribution portal (bugs, requests, etc):
 ## Get popular software
 * Plex Media Server - A media server if you have Roku
 * PS3 Media Server - A media server if you have WDTV
+* Wine - Run Windows programs on Linux
 * Netflix-Desktop - Watch Netflix by running Firefox inside Wine
 * Netflix/Pipelight - Watch Netflix properly
 * Google Chrome - The proper web browser from Google (have you considered Chromium instead?)
