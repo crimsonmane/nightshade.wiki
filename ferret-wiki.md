@@ -12,6 +12,7 @@ Contribution portal (bugs, requests, etc):
 * Handbrake - Best way to rip DVD's
 
 ## Get help diagnosing your Linux Mint
+* Install Bumblebee for systems using Optimus Intel/NVIDIA hybrid/switchable video card
 * Automatically checks if Medibuntu is in your sources, and prompts to remove it. Resolves update issue.
 * Automatically checks for wifi issues - currently only BCM43xx
 * Boot Repair - a program to help resolve boot issues.
